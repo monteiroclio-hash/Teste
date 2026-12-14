@@ -1357,7 +1357,7 @@
             textarea.value = texto;
         }
 
-        /* CONSOLIDADO DE NOTAS DAS 4 ETAPAS (CAIXA "NOTA") */
+        /* CONSOLIDAÇÃO DE NOTAS DAS 4 ETAPAS (CAIXA "NOTA") */
         function gerarPainelNotaGeral() {
             const turma = document.getElementById('turma-select-relatorio').value;
             const e1 = calcularEtapaTurma(turma, '1').resultados;
@@ -1368,7 +1368,7 @@
             const tbody = document.getElementById('tbody-nota-geral');
             tbody.innerHTML = '';
 
-            let texto = `CONSOLIDADO FINAL DE NOTAS (1ª A 4ª ETAPA)\n`;
+            let texto = `CONSOLIDAÇÃO FINAL DE NOTAS (1ª A 4ª ETAPA)\n`;
             texto += `TURMA: ${turma}\n`;
             texto += `=======================================================\n\n`;
 
@@ -1834,7 +1834,7 @@
             texto += `Total Indisciplina: ${atrapalharam.length}\n`;
             texto += `-------------------------------------------\n\n`;
 
-            texto += `PARTICIPAÇÃO / DESTAQUE (P):\n`;
+            texto += `PARTICIPAÇÃO (P):\n`;
             if (participacoes.length === 0) {
                 texto += `Nenhuma participação destacada registrada.\n`;
             } else {
